@@ -1,0 +1,32 @@
+fold.py: full path identity, adverse signs and minor interpolation
+full operator identity, 5 products and two wrong orientations checked
+all 1024 cycle orthants passed
+path identity, two failed mutations and mixed orthogonality
+ten-variable coefficients and all five leading minors
+
+limit.py: exact constant and independent subdivision
+symbolic polynomial, completed square, rational strict comparison
+4096 rational cells; lower slack 0.00038938118229175955 ; 1.89 not certified by this test
+
+loops.py: physical-space diagnostics
+5 positive 21 of 128
+9 positive 128 of 128
+12 positive 128 of 128
+18 positive 128 of 128
+zero scores (np.float64(0.0), np.float64(0.0))
+nilpotent test 0.019999999999999574 0.21725686571210368
+cyclic (np.float64(0.06061999999999834), np.float64(0.056767111682196746))
+cyclic (np.float64(1.9999999999242846e-05), np.float64(1.9999700000373217e-05))
+
+decay.py: exact polytope and weight checks
+vertices 12 product bound 23491893101/244140625000 0.096222794141696
+tail products, floors, cyclic direction and zero weights checked
+
+forward.py: reorthogonalized increments and direct frame compression
+dimensions 185 105 excess 0.008326332386030533 0.008326332386030533 largest escape 0.11966929584945074 max squared score ratio 0.9972613591858382
+dimensions 315 205 excess 0.008463479545720798 0.008463479545719466 largest escape 0.12040632264572369 max squared score ratio 0.9972138178109536
+dimensions 495 405 excess 0.008531987741700497 0.008531987741698721 largest escape 0.1186902384995436 max squared score ratio 0.9988193110867892
+dimensions 795 705 excess 0.008686564568207267 0.008686564568204158 largest escape 0.12039968391353255 max squared score ratio 0.9992261882565053
+
+escape.py: rational local and adverse tests
+9 local rational Grams with transport beyond last layer; two adverse controls each

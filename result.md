@@ -2,7 +2,7 @@
 
 **Xinglang Zhang** (Independent Researcher) and **Zhiqing Cui** (HKUST)
 
-For [Physics Commons PC-90247](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90247). Partial solution for review.
+For [Physics Commons PC-90247](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90247). Prescribed-gap solution for review.
 
 Let $P_i$ be five orthogonal projections on a common nonzero finite-dimensional complex Hilbert space, with $P_iP_{i+1}=0$ cyclically. Use operator norms throughout. Write
 $$
@@ -13,16 +13,19 @@ The question asks for the least constant $C_*$ such that $V\le C_*M$ always. The
 
 ## Results
 
-1. For all dimensions and ranks, if $V>0$ then
-   $$
-    V\lambda(\lambda-1)^2\le 2 K M,\qquad
-    K=\frac{16387368973}{5781443850}<2.8345 .
-   $$
-   Thus $C_*\le K$, improving the bound 6 in our proposal. This includes the implication $M=0\Rightarrow V\le0$.
-2. Independently $M\ge F(V)$ for $V>0$, for the explicit cubic in the [block shift argument](cubic.md). Equality holds at maximum excess. For instance $V\ge0.05668$ forces $V<2M$.
-3. The sharp coefficient is one whenever two projections at physical distance two have rank one. This implies $V\le M$ for **all dimensions up to five**. Positive equality forces a reducing symmetric qutrit. See the [rank-one overlap bound](channel.md) and [dimension argument](five.md). We also retain the independent [resolvent proof](rays.md) under an additional codimension condition.
+Write $C(n)$ for the dimension-$n$ optimum. For any integer $k\ge1$ set $n=5+100k$. We prove
+$$
+ C(n)\le C_*\le (1+25\cdot 10^{-k})C(n).
+$$
+This answers the prescribed-gap alternative. Our [reduction](reduction.md) builds on Denis Titov [#2538](https://github.com/OpenRSI-Foundation/physics-commons/issues/2538), reducing dimension from polynomial to logarithmic in the inverse gap. See [decay](decay.md), [construction](forward.md), [score control](relative.md) and [algorithm](decisions.md). We give no closed form and claim no practical runtime.
 
-The first proof combines a [signed cycle inequality](cycle.md), an [expansion](expansion.md) in ten directed products and a [joint estimate](estimate.md) using both parts of an orthogonal decomposition. The second and third proofs do not require the first. We leave the sharp universal value open. Both five-dimensional profiles singled out by Ma, $(2,2,1,2,1)$ and $(2,1,2,1,1)$, are covered.
+## Explicit bounds and special cases
+
+1. For all dimensions and ranks, $V>0$ implies $V<1.894 M$, so $C_*\le1.894$. In particular $M=0$ implies $V\le0$. We improve on the bound 6 in our proposal and on the bound 2.8345 in the first version of this solution.
+2. Independently $M\ge F(V)$ for $V>0$, for the explicit cubic in the [block shift argument](cubic.md). Equality holds at maximum excess. For instance $V\ge0.1$ forces $V<1.404 M$.
+3. The sharp coefficient is one with **any two rank-one projections**, and for **all dimensions up to five**. Positive equality forces a reducing symmetric qutrit. See the [rank-one overlap bound](channel.md), [dimension argument](five.md) and [extension](exclusions.md). We retain the independent [resolvent proof](rays.md) under an additional codimension condition.
+
+For 1.894 read the [expansion](expansion.md), [regrouping through (4)](estimate.md), definition of the [block shift](cubic.md), then [folding](fold.md), [loop cancellation](cancel.md) and [constant](constant.md). The [signed cycle inequality](cycle.md) is needed only for the earlier estimate.
 
 ## Sources and prior results
 
