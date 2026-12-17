@@ -1,0 +1,31 @@
+identity.py: reduce projection words and check cycle signs
+full operator identity, 5 products and two wrong orientations checked
+all 1024 cycle orthants passed
+
+bounds.py: rational and quadratic-field comparisons
+upper 16387368973/5781443850 quadratic vertex 1945/4536
+0.04207 strictly below 16387368973/5781443850
+0.05668 strictly below 2
+0.06 strictly below 1907/1000
+0.1 strictly below 351/250
+0.19864 strictly below 106787183/100000000
+0.2 strictly below 533/500
+
+cut.py: algebra, signs and equality
+rank-one update, score and comparison branches, equality checked
+
+stress.py: original-order diagnostics
+4 positive 104 of 160
+6 positive 160 of 160
+9 positive 160 of 160
+13 positive 160 of 160
+17 positive 160 of 160
+orthogonal (np.float64(-1.0), np.float64(0.0))
+two copies (np.float64(0.0), np.float64(0.0))
+symmetric (np.float64(0.23606797749978936), np.float64(0.2360679774997902))
+cyclic example 0.06061999999999834 0.056767111682196746 1.067871839937383
+ray cut 5 2 2 146 passed
+ray cut 8 2 4 146 passed
+ray cut 13 6 8 146 passed
+ray cut 14 1 1 146 passed
+ray cut equality 0.2360679774997898 0.2360679774997901

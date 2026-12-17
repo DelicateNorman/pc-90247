@@ -1,0 +1,21 @@
+# Research notes · 17 December 2026 UTC
+
+See [sources and problem statement](result.md). Our [original materials](https://github.com/DelicateNorman/pc-open-questions-20261216/tree/5e6ff8a565721144855a262002d9c40c64c89adf/pentagon) contain the 1.06787183 lower witness, upper coefficient 6, exact witness checks, and notes on earlier sources. We reuse the elementary expansion and adapt our free-word and random-projection tests. The manuscript templates are adapted from [our displacement-lattice submission](https://github.com/DelicateNorman/pc-90240/tree/3ba79d62bc8305987ecb8806e20e0ec97cccf031) and are only for presentation.
+
+**21:33–21:40.** Looked up the new problem number and public activity. Revisited the three-column cyclic construction. Searches with reflection symmetry and more columns by SciPy SLSQP found no convincing substantial gain; small differences on the order of the feasibility tolerance were not treated as records. At a commuting boundary the quotient computation returned NaN; the mathematical bound must be stated without dividing by the score.
+
+Tried a small moment problem in the cyclic shift and its adjoint (Clarabel, exploratory only). Numerical behavior near zero excess was poor. At excess 0.06, however, the cubic word alone appeared active with value about 0.03147654. No bound is inferred from the relaxation or solver status.
+
+**21:42–21:48.** Reworked the old ten-cycle bound: keep the sign of the distance-two interaction, then remove one orthogonal component in each equal-sign term. Budgeting the other components separately still gave numerical coefficients above 3. Using the odd-to-even pairing in the remaining sum and applying the other score to just one side of each even pair resulted in a scalar optimum near 2.83448. Checked a quadratic majorant with rational tangency parameters. The direction used on the odd cycle is reversed relative to the even cycle.
+
+Independently compressed the shift together with its adjoint using the extremal vector and one antisymmetric direction. Optimizing the diagonal entry of the compression recovers the cubic value above. The cubic is negative near zero, so the two arguments are complementary. Checked signs and chose thresholds away from the roots for strict rational tests.
+
+**21:49–21:51.** Checked the full operator identity without assuming a top eigenvector, using only free projection words. Changing the sign of the step or reversing the length-three pairing fails this check. Formed the quadratic in each of the 1,024 orthants to check the cancellation move independently of the displayed formula. Checked the cubic coefficients by completing the square and its endpoint by substitution. Compared with direct diagonalizations in complex space.
+
+Searched GitHub issues again by the problem ID and KCBS, and checked arXiv for KCBS and contextuality. Rechecked the section and theorem references in Wu v2, the counterexample and Ma. Found no stronger general coefficient or existing solution to this problem in these checks; searches are not exhaustive.
+
+**21:53–21:57.** For Ma's three-double case, splitting off the single remaining direction led to the positive eigenvalue equation. Initial experiments used the missing line of the last rank-two projection; the resolvent only needs its complement's weight on one vector. Verified this equation against physical eigenvalues, then cleared the resolvent symbolically. The ratio bound from the fixed crossing pair alone can be too small. Two further crossing products give a comparison that reduces to the equal-parameter case in two monotone pieces.
+
+Reconstructed the integer-frame counterexample of yinghuochong with a QR orthonormalization for each frame and passed the five frames to the same numerical audit: ratio about 1.02303. The cyclic example of the question has ratio about 1.06787. Also tested 800 complex examples, 584 examples on the new cut including boundaries, commuting cases and symmetric equality. Numerical tests are sanity checks, not proof by sampling.
+
+**21:57–21:59.** Rechecked catalog (expert), prior proposal, issue search and live submission instructions. Reviewed the six-page PDF, threshold table, physical vs chord labels, zero-score cases and proof scope. No assertion of the optimal universal value or of a classification of all five-dimensional profiles.
