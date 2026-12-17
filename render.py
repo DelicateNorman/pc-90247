@@ -2,11 +2,12 @@
 from pathlib import Path
 import subprocess
 
-parts='result cycle expansion estimate cubic rays'.split()
+parts='result cycle expansion estimate cubic rays channel five'.split()
 doc=[]
 for key in parts:
-    if key in ('cycle','estimate','cubic','rays'):doc.append(r'\clearpage')
+    if key in ('cycle','estimate','cubic','rays','channel','five'):doc.append(r'\clearpage')
     if key=='cubic':doc.append(r'\enlargethispage{14pt}')
+    if key=='five':doc.append(r'\small')
     p=Path(key+'.md').read_text()
     for name in parts:p=p.replace(']('+name+'.md)','](#'+name+')')
     title,rest=p.split('\n',1)

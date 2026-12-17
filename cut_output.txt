@@ -1,0 +1,24 @@
+compare.py: exact Schur complement, corrected Gram and rank patterns
+direct 2x2 Schur pivots, determinant, threshold and endpoint scores
+symmetric reducing sector
+1 0 positive rank patterns obeying triples with no ray chord
+2 0 positive rank patterns obeying triples with no ray chord
+3 0 positive rank patterns obeying triples with no ray chord
+4 0 positive rank patterns obeying triples with no ray chord
+5 0 positive rank patterns obeying triples with no ray chord
+6 11 positive rank patterns obeying triples with no ray chord
+
+table.py: exact Table 2 tests, excess printed as floats
+1 excess 0.006743442709610951 verified cuts 5 ray pair to minimum [(2, 2)]
+2 excess 0.0032466012029166596 verified cuts 4 ray pair to minimum [(1, 4), (4, 4)]
+3 excess 0.06719410099448722 verified cuts 3 ray pair to minimum [(2, 2)]
+4 excess 0.16486281171579262 verified cuts 4 ray pair to minimum [(2, 0), (4, 1)]
+5 excess 0.2098978429035409 verified cuts 3 ray pair to minimum [(2, 0)]
+
+paths_test.py: varied rank profiles, residuals and minimizing edges
+(5, 2, 1, 2) 300 positive minima [ 34 175  31]
+(6, 2, 2, 2) 300 positive minima [ 39 167  34]
+(9, 2, 4, 3) 300 positive minima [ 37 166  37]
+(12, 3, 5, 9) 300 positive minima [ 25 183  32]
+(19, 7, 10, 15) 300 positive minima [ 43 162  35]
+rank-one overlap with two rank-two endpoints

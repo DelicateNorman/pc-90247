@@ -20,9 +20,9 @@ The question asks for the least constant $C_*$ such that $V\le C_*M$ always. The
    $$
    Thus $C_*\le K$, improving the bound 6 in our proposal. This includes the implication $M=0\Rightarrow V\le0$.
 2. Independently $M\ge F(V)$ for $V>0$, for the explicit cubic in the [block shift argument](cubic.md). Equality holds at maximum excess. For instance $V\ge0.05668$ forces $V<2M$.
-3. The sharp coefficient is one for the class in the [two-ray argument](rays.md). In particular this resolves the coefficient-one inequality for the rank profile $(2,2,1,2,1)$ in dimension five.
+3. The sharp coefficient is one whenever two projections at physical distance two have rank one. This implies $V\le M$ for **all dimensions up to five**. Positive equality forces a reducing symmetric qutrit. See the [rank-one overlap bound](channel.md) and [dimension argument](five.md). We also retain the independent [resolvent proof](rays.md) under an additional codimension condition.
 
-The first proof combines a [signed cycle inequality](cycle.md), an [expansion](expansion.md) in ten directed products and a [joint estimate](estimate.md) using both parts of an orthogonal decomposition. The second and third proofs do not require the first. We leave the sharp universal value open. The other unresolved five-dimensional profile identified by Ma, $(2,1,2,1,1)$, is outside the two-ray theorem.
+The first proof combines a [signed cycle inequality](cycle.md), an [expansion](expansion.md) in ten directed products and a [joint estimate](estimate.md) using both parts of an orthogonal decomposition. The second and third proofs do not require the first. We leave the sharp universal value open. Both five-dimensional profiles singled out by Ma, $(2,2,1,2,1)$ and $(2,1,2,1,1)$, are covered.
 
 ## Sources and prior results
 
